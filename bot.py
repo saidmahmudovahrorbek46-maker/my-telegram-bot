@@ -5,7 +5,7 @@ import json
 import datetime
 
 # Bot sozlamalari
-bot = telebot.TeleBot("8992035812:AAEkWKoCH1hviSDEnLdEMOoaT6D60L0MVts")
+bot = telebot.TeleBot("8992035812:AAEX-H631f9l1fhDr67eXpz5HQ3oZW4FRMM")
 ADMIN_ID = 7523074495  
 user_sessions = {}
 DB_FILE = "bot_users.json"
